@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Environment / secrets (never commit these)
+.env
+
+# Pipeline output (the folder itself is kept with .gitkeep)
+output/*
+!output/.gitkeep
